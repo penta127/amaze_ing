@@ -1,0 +1,15 @@
+# 特定のディレクトリの中身を無視する
+venv/
+mlx_CLXV/
+mazegen.egg-info/
+dist/
+
+# 特定の拡張子ファイルを無視する
+*.tgz
+
+# 特定のファイルを無視する
+output_validator.py
+maze.txt
+
+# 特定のディレクトリ名のディレクトリを無視する
+*/__pycache__/

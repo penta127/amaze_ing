@@ -1,0 +1,26 @@
+[build-system]
+# ビルドに使用するツールを指定します。標準的な setuptools を使います。
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+# パッケージ名（mazegen-* の形式にする必要があります）
+name = "mazegen" 
+version = "1.0.0"
+description = "A reusable maze generation and solver library"
+authors = [
+    { name = "tkamizak-koito", email = "tkamizak@student.42tokyo.jp" }
+]
+
+# インストールに最低限必要な Python バージョン
+requires-python = ">=3.8"
+# ライブラリの依存関係（標準ライブラリのみなら空でOK）
+dependencies = []
+
+# pip install した際に README を説明文として表示するための設定
+readme = "README.md"
+license = "MIT"
+
+[tool.setuptools]
+# mazegen フォルダ内のソースコードを自動的に見つける設定
+packages = ["mazegen"]
